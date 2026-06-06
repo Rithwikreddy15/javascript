@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>constructor function</title>
+</head>
+<body>
+    <script>
+        //constructor function
+        /*function getBookDefault(){
+            this.title=null
+            this.price=0
+        }*/
+        //constructor function with parameter
+        function getBookDefault(title, price){
+            this.title=title
+            this.price=price
+        }
+        var book1=new getBookDefault("Javascript", 12.3)
+        console.log(book1.title, book1.price)
+    </script>
+</body>
+</html>

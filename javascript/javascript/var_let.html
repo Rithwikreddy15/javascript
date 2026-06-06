@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope of fields</title>
+</head>
+<body>
+    <script>
+        function test(){
+            var a=10
+            if(a>5){
+                let b=20
+                console.log(a,b)
+            }
+            console.log(a,b) //b is not defined here as it is block scoped
+        }
+    test()
+    </script>
+</body>
+</html>
+ 

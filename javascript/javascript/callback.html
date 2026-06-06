@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>callback</title>
+</head>
+<body>
+    <script>
+        function raiseTicket(callback) {
+            setTimeout(() => {
+                console.log('Ticket raised!');
+            }, 2000);
+        }
+ 
+        function resolveTicket() {
+            setTimeout(() => {
+            console.log('Ticket resolved!');
+            }, 1000);
+        }
+ 
+        raiseTicket();
+        resolveTicket();
+    </script>
+</body>
+</html>
+ 

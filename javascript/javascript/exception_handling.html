@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exception handling</title>
+</head>
+<body>
+    <script>
+        try{
+            a=parseInt(prompt("Enter dividend"))
+            b=parseInt(prompt("Enter divisor"))
+            if(isNaN(a) || isNaN(b)){
+                throw "Please enter valid numbers"
+            }
+            if(b==0){
+                throw "Divisor cannot be zero"
+            }
+            console.log(`The quotient is ${a/b}`)
+        }
+        catch(e){
+            window.alert(e)
+        }
+        finally{
+            console.log("Execution completed")
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>An Ajax example</title>
+    <script>
+    function getData(dataSource, divID){
+        var ajaxObject = new XMLHttpRequest();
+        if(ajaxObject) {
+            var obj = document.getElementById(divID);
+            ajaxObject.open("GET", dataSource);
+            ajaxObject.onreadystatechange = () => {
+                if (ajaxObject.readyState == 4 && ajaxObject.status == 200) {
+                    obj.innerHTML = ajaxObject.responseText;
+                }
+            };
+            ajaxObject.send(null);
+        }
+    }
+    </script>
+</head>
+<body>
+    <h1>Ajax example</h1>
+    <form>
+        <input type="button" value="Fetch Message 1" onclick="getData('data.txt', 'div1')">
+      
+        <input type="button" value="Fetch Message 2" onclick="getData('data2.txt', 'div1')">
+    </form>
+
+    <div id="div1">
+        <p>The fetched message will appear here.</p>
+    </div>
+
+    <div id="div2">
+        <p>This text will remain intact</p>
+    </div>
+</body>
+</html>

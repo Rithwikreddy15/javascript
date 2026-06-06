@@ -1,0 +1,86 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Using event attributes</title>
+    <script>
+        function showAlert() {
+            /*const name = document.getElementById('name').value;
+            const city = document.getElementById('city').value;*/
+            //valu, name and type are the properties of the event object
+            const name = document.getElementsByName('name')[0].value;
+            const city = document.getElementsByName('city')[0].value;
+            alert(`Hello ${name} from ${city}!`);
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        Name <input type="text" id="name" name="name"/>
+        <br/>
+        City <input type="text" id="city" name="city"/>
+        <br/>
+        <input type="button" onclick="showAlert()" value="Show Alert">
+    </form>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expanded Event Attributes</title>
+    <script>
+        function showAlert() {
+            // Fetching values by Name attribute
+            const name = document.getElementsByName('name')[0].value;
+            const city = document.getElementsByName('city')[0].value;
+            const contact = document.getElementsByName('contact')[0].value;
+            const address = document.getElementsByName('address')[0].value;
+            
+            // For radio buttons, we find the one that is checked
+            const genderOptions = document.getElementsByName('gender');
+            let gender = "";
+            for (let option of genderOptions) {
+                if (option.checked) {
+                    gender = option.value;
+                    break;
+                }
+            }
+
+            alert(
+                `Details Submitted:\n` +
+                `Name: ${name}\n` +
+                `City: ${city}\n` +
+                `Contact: ${contact}\n` +
+                `Gender: ${gender}\n` +
+                `Address: ${address}`
+            );
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        <p>Name: <input type="text" name="name"/></p>
+        
+        <p>City: <input type="text" name="city"/></p>
+        
+        <p>Contact Number: <input type="tel" name="contact"/></p>
+        
+        <p>Gender: 
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </p>
+        
+        <p>Address:<br/>
+            <textarea name="address" rows="3" cols="30"></textarea>
+        </p>
+        
+        <input type="button" onclick="showAlert()" value="Show Alert">
+    </form>
+</body>
+</html>

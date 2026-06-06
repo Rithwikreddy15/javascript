@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>json</title>
+</head>
+<body>
+    <script>
+        var book = {
+            "title": "The Great Gatsby",
+            "author": "F. Scott Fitzgerald",
+            "year": 1925,
+            "genres": ["Novel", "Historical"],
+            "available": true
+        };
+        console.log(book);
+        console.log(book.title, book['author']);
+        var bookJSON = JSON.stringify(book);
+        console.log(bookJSON);
+        console.log(bookJSON.title);    //undefined, because bookJSON is a string, not an object
+        var parsedBook = JSON.parse(bookJSON);
+        console.log(parsedBook);
+        console.log(parsedBook.title, parsedBook.author);
+    </script>
+</body>
+</html>

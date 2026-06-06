@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>callback</title>
+</head>
+<body>
+    <script>
+        function raiseTicket(id, issue,callback) {
+            setTimeout(() => {
+                console.log('Ticket raised! ID: ${id}, Issue: ${issue}');
+                callback(id, issue);
+            }, 1000);
+        }
+ 
+        function resolveTicket(id, issue) {
+            setTimeout(() => {
+            console.log('Ticket resolved! ID: ${id}, Issue: ${issue}');
+            }, 1000);
+        }
+ 
+        raiseTicket(1, "Test run 1.2 failed", (id, issue) => { resolveTicket(id, issue) });
+        //raiseTicket(1, "Test run 1.2 failed", () => { resolveTicket() });
+        //resolveTicket();
+    </script>
+</body>
+</html>

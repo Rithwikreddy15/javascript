@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>class and object</title>
+</head>
+<body>
+    <script>
+        //class
+        class Book{
+            constructor(title, price){
+                this.title=title
+                this.price=price
+            }
+            show(){
+                console.log(this.title, this.price)
+            }
+        }
+ 
+        //inheritance
+        class EBook extends Book{
+            constructor(title, price, fileSize){
+                super(title, price)   //call the constructor of the parent class
+                this.fileSize=fileSize
+            }
+            show(){
+                super.show()
+                console.log(this.fileSize)
+            }
+        }
+        var book1=new Book("Javascript", 12.3)
+        book1.show()
+        var ebook1=new EBook("Advanced Javascript", 20.0, "2MB")
+        ebook1.show()
+    </script>
+</body>
+</html>

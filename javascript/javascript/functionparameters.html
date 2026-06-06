@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>constructor and factory  function</title>
+</head>
+<body>
+    <script>
+        //constructor function
+        /*function getBookDefault(){
+            this.title=null
+            this.price=0
+        }*/
+       
+        //constructor function with parameter
+        /*function getBookDefault(title, price){
+            this.title=title
+            this.price=price
+        }*/
+ 
+        //factory function
+        /*function getBookDefault(){
+            return {title:null, price:0}
+        }*/
+ 
+        //factory function with parameter
+        function getBookDefault(title, price){
+            return {title:title, price:price}
+        }
+       
+        var book1=getBookDefault("Javascript", 12.3)
+        console.log(book1.title, book1.price)
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js objects</title>
+</head>
+<body>
+    <script>
+        const person={
+            name:"Alice",
+            age:25,
+            city:"New York"
+        }
+        console.log(person.name) //accessing properties using dot notation
+        console.log(person["age"]) //accessing properties using bracket notation
+ 
+        person.country="USA" //adding new property to the object
+        console.log(person)
+ 
+        delete person.city //deleting a property from the object
+        console.log(person)
+ 
+        for(const key in person){ //iterating over object properties
+            console.log(key,person[key])
+        }
+    </script>
+</body>
+</html>

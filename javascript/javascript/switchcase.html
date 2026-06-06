@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branching  statements </title>
+</head>
+<body>
+    <script>
+        /*var principal=100000;
+        var period=1;
+        var ROI;
+        if(principal>1000000)
+            ROI=5.5;
+        else if(principal>500000 && principal<=1000000)
+            ROI=5.0;
+        else if(principal>100000 && principal<=500000)
+            ROI=4.75;
+        else
+            ROI=4.5;
+        var simpleInterest=(principal*ROI*period)/100;
+        console.log("Simple Interest is "+simpleInterest);*/
+ 
+        //switch-case
+       /* var day=parseInt(prompt("Enter day number (1-7):"))
+        switch(day){
+            case 1: console.log("Monday");
+                    break;
+            case 2: console.log("Tuesday");
+                    break;
+            case 3: console.log("Wednesday");
+                    break;
+            case 4: console.log("Thursday");
+                    break;
+            case 5: console.log("Friday");
+                    break;
+            case 6: console.log("Saturday");
+                    break;
+            case 7: console.log("Sunday");
+                    break;
+            default: console.log("Invalid day");
+        }  */
+
+    var num = parseInt(prompt("Enter a single digit:"));
+
+switch(num) {
+    case 0:
+    case 1:
+        console.log("Binary digit");
+        break;
+    case 2:
+    case 3:
+    case 4:
+    case 5:
+    case 6:
+    case 7:
+    case 8:
+    case 9:
+        console.log("Not a binary digit");
+        break;
+    default:
+        console.log("Invalid input");
+}
+    </script>
+</body>
+</html>

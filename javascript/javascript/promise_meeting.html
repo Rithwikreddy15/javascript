@@ -1,0 +1,10 @@
+<script src="promise_meeting.js"></script>
+<script>
+    var meeting = new Meeting();
+
+    meeting.greet()
+    .then(() => meeting.treat())
+    .then(() => meeting.discuss())
+    .then(() => meeting.close())
+    .catch(() => console.log("Error in meeting flow"));
+</script>

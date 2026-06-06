@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branching  statements </title>
+</head>
+<body>
+    <script>
+        var principal=100000;
+        var period=1;
+        var ROI;
+        if(principal>1000000)
+            ROI=5.5;
+        else if(principal>500000 && principal<=1000000)
+            ROI=5.0;
+        else if(principal>100000 && principal<=500000)
+            ROI=4.75;
+        else
+            ROI=4.5;
+        var simpleInterest=(principal*ROI*period)/100;
+        console.log("Simple Interest is "+simpleInterest);
+    </script>
+</body>
+</html>

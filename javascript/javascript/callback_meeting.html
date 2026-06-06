@@ -1,0 +1,12 @@
+<script src="callback_meeting.js"></script>
+    <script>
+    var meeting = new Meeting();
+
+meeting.greet(() => {
+    meeting.treat(() => {
+        meeting.discuss(() => {
+            meeting.close();
+        });
+    });
+});
+</script>

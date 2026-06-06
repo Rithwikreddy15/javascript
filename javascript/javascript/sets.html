@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set & Map</title>
+</head>
+<body>
+    <script>
+        const set=new Set()
+        set.add(10)
+        set.add(20)
+        set.add(30)
+        set.add(10) //duplicate values are not added to the set
+        //console.log(set)
+        for(const value of set){
+            console.log(value)
+        }
+ 
+        const map=new Map()
+        map.set("name","John")
+        map.set("age",30)
+        map.set("city","New York")
+        //console.log(map)
+        for(const [key,value] of map){
+            console.log(key,value)
+        }
+    </script>
+</body>
+</html>
